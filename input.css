@@ -1,0 +1,16 @@
+@layer utilities {
+    .section-min-height {
+        min-height: calc(100vh - 68px)
+    }
+
+    .toggle-btn > div::before {
+        transform: translateY(0) rotate(45deg);
+    }
+    .toggle-btn > div::after {
+        transform: translateY(0) rotate(-45deg);
+    }
+    .toggle-btn > div {
+        background-color: transparent;
+        transform: rotate(720deg);
+    }
+}
